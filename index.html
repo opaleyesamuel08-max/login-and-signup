@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auth UI</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .container {
+      display: flex;
+      width: 900px;
+      max-width: 95%;
+      height: 550px;
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .form-section {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      transition: all 0.4s ease;
+    }
+
+    .login {
+      background: #f9f9f9;
+    }
+
+    .signup {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .login input {
+      background: #eee;
+    }
+
+    .signup input {
+      background: rgba(255,255,255,0.2);
+      color: white;
+    }
+
+    input:focus {
+      transform: scale(1.03);
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .login button {
+      background: #667eea;
+      color: white;
+    }
+
+    .signup button {
+      background: white;
+      color: #764ba2;
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .signup input::placeholder {
+      color: #eee;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        height: auto;
+      }
+
+      .form-section {
+        padding: 30px;
+      }
+
+      .signup {
+        border-radius: 0 0 20px 20px;
+      }
+
+      .login {
+        border-radius: 20px 20px 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Login -->
+    <div class="form-section login">
+      <h2>Login</h2>
+      <div class="input-group">
+        <input type="email" placeholder="Email">
+      </div>
+      <div class="input-group">
+        <input type="password" placeholder="Password">
+      </div>
+      <button>Sign In</button>
+    </div>
+
+    <!-- Signup -->
+    <div class="form-section signup">
+      <h2>Create Account</h2>
+      <div class="input-group">
+        <input type="text" placeholder="Full Name">
+      </div>
+      <div class="input-group">
+        <input type="email" placeholder="Email">
+      </div>
+      <div class="input-group">
+        <input type="password" placeholder="Password">
+      </div>
+      <button>Sign Up</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
